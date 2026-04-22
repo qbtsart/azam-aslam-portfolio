@@ -1,0 +1,73 @@
+{
+  "projects": [
+    {
+      "id": "seed-project-3",
+      "title": "Customer Support Bot",
+      "category": "AI Bot",
+      "description": "AI-powered chatbot for 24/7 customer support automation.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500",
+      "link": "https://example.com/customer-support-bot",
+      "timeline": "4 weeks",
+      "tools": [
+        "OpenAI",
+        "Node.js",
+        "Automation",
+        "Webhook Integrations"
+      ],
+      "highlights": [
+        "Intent-based replies for common support and lead-qualification flows.",
+        "Escalation path to human support with structured context handoff.",
+        "CRM-ready integrations for capturing enquiries and follow-up actions."
+      ],
+      "outcome": "Automated repetitive support questions, improved first-response speed, and created a cleaner handoff path for sales enquiries.",
+      "createdAt": "2026-04-01T12:20:00.000Z",
+      "updatedAt": "2026-04-01T12:20:00.000Z"
+    },
+    {
+      "id": "seed-project-2",
+      "title": "Brand Documentary",
+      "category": "Video Editing",
+      "description": "Cinematic brand video with color grading and motion graphics.",
+      "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=500",
+      "link": "https://example.com/brand-documentary",
+      "timeline": "3 weeks",
+      "tools": [
+        "Premiere Pro",
+        "After Effects",
+        "DaVinci Resolve"
+      ],
+      "highlights": [
+        "Narrative-led edit designed around audience retention and brand emotion.",
+        "Color grading, sound polish, and motion graphics package for launch week.",
+        "Multiple cutdowns prepared for ads, reels, and social distribution."
+      ],
+      "outcome": "Created a cinematic launch asset that gave the brand one hero story plus reusable short-form content for marketing.",
+      "createdAt": "2026-04-01T12:10:00.000Z",
+      "updatedAt": "2026-04-01T12:10:00.000Z"
+    },
+    {
+      "id": "seed-project-1",
+      "title": "E-Commerce Platform",
+      "category": "Full Stack",
+      "description": "A modern e-commerce website with React, Node.js, and payment integration.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500",
+      "link": "https://example.com/ecommerce-platform",
+      "timeline": "6 weeks",
+      "tools": [
+        "React",
+        "Node.js",
+        "Stripe",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Custom storefront and secure checkout flow built for high-conversion browsing.",
+        "Admin dashboard for orders, products, offers, and reporting.",
+        "Mobile-first interface with analytics hooks for campaign tracking."
+      ],
+      "outcome": "Delivered a polished commerce experience that reduced manual order handling and created a stronger launch-ready sales flow.",
+      "createdAt": "2026-04-01T12:00:00.000Z",
+      "updatedAt": "2026-04-01T12:00:00.000Z"
+    }
+  ],
+  "messages": []
+}
